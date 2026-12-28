@@ -43,4 +43,4 @@ Used Claude to profile the data and write the code, tests and documents.
 | A clean `npm ci` tried to compile `better-sqlite3` and failed | Added `.npmrc` to use the shipped binaries; found by installing from a fresh unzip |
 | `npm test` also ran the standalone checker as a test, which failed | Point the script at the test file |
 
-*My own changes and rejections (fill in before submitting):*
+
