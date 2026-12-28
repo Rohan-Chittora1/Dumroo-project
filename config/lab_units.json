@@ -1,0 +1,14 @@
+{
+  "aliases": { "[iU]/L": "U/L" },
+  "labs": {
+    "4548-4": {
+      "name": "HbA1c", "unit": "%", "min": 2, "max": 25,
+      "convert": { "mmol/mol": { "multiply": 0.09148, "add": 2.152 } }
+    },
+    "33914-3": { "name": "eGFR", "unit": "mL/min/{1.73_m2}", "relabel": ["mL/min"] },
+    "10834-0": {
+      "name": "Globulin", "unit": "g/dL",
+      "convert": { "g/L": { "multiply": 0.1, "add": 0, "onlyIfAbove": 10 } }
+    }
+  }
+}

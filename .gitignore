@@ -1,0 +1,9 @@
+node_modules/
+out*/
+*.db
+*.csv
+*.zip
+coherent-clinical-data-csv/
+data/
+.env
+.salt
